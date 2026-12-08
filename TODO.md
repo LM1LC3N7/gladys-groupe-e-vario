@@ -67,3 +67,4 @@
 - **No configuration, no button**: the inputs belong to the contract.
 - **CI**: `timeout-minutes: 30` on the jobs (a test that hangs never blocks a
   runner); the release tag of this first version is set by hand.
+- 2026-12-08 — Logo: not taken (introuvable); https://www.groupe-e.ch/ answers 403 (Cloudflare challenge) to every download and WebFetch, so neither the header logo nor the legal holder could be read: notice worded with 'their respective owner' (to retry later).

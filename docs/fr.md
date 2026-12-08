@@ -145,3 +145,5 @@ Aucun secret ni donnée personnelle. Un fichier illisible est relu toutes les
   ne recalcule pas les coûts passés d'un contrat délégué.
 - Le prix « intégré » est repris tel que Groupe E le publie : ce qu'il comprend
   (TVA, taxes) n'a pas été vérifié sur une facture.
+
+Groupe E et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Groupe E ni approuvée par Groupe E.

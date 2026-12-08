@@ -22,3 +22,5 @@ hour that does not read is left unknown.
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), the Gladys SDK.
+
+Groupe E and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Groupe E.

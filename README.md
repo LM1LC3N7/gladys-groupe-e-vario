@@ -35,3 +35,5 @@ node scripts/mutants.mjs # mutation check of the guards (use memcap)
 
 Requires Gladys 5.3.0 or later (energy contracts, `countries`). Licence: Apache-2.0
 (`LICENSE`); notices in `THIRD_PARTY_NOTICES.md`.
+
+Groupe E and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Groupe E.

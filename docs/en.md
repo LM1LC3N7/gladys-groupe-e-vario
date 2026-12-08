@@ -139,3 +139,5 @@ without asking Groupe E anything, and never overwritten with an empty state.
   does not compute again the past costs of a delegated contract.
 - The "integrated" price is taken as Groupe E publishes it: what it includes
   (VAT, levies) was not checked against a bill.
+
+Groupe E and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Groupe E.
